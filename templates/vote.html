@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voting</title>
+    <link rel="stylesheet"
+    href="{{ url_for('static',
+    filename='style.css') }}">
+</head>
+<body>
+
+  <div class="vote-box">
+{% with messages = get_flashed_messages() %}
+  {% if messages %}
+    {% for msg in messages %}
+      <p style="
+      background: green;
+      color: white;
+      padding:10px;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      ">
+      {{ msg }}
+      </p>
+    {% endfor %}
+  {% endif %}
+{% endwith %}
+
+
+       <h1>Vote Page</h1>
+       <h2>Cast Your Vote</h2>
+       <p>Select one candidate</p>
+       <form method="POST">
+           {% for candidate in candidates %}
+           <label class="candidate-option"><input type="radio" name="candidate" value="{{ candidate[0] }}" required>
+          {{ candidate[1] }}
+          </label>
+          {% endfor %}
+          <br>
+          <button type="submit" class="btn">Vote Now</button>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,310 @@
+ * { 
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial,sans-serif;
+      }
+
+      body {
+        height: 100vh;
+        background: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+        url("https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        color:azure;
+        text-align: center;
+      }
+
+      .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 40px;
+        background-color: rgba(0,0,0,0.2);
+      }
+    
+      .logo {
+        font-size: 30px;
+        font-weight: bold;
+      }
+      
+      .nav-links a {
+        color: white;
+        text-decoration: none;
+        margin-left: 25px;
+        font-size: 18px;
+      }
+      
+      .hero {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+      }
+
+      .hero h1 {
+        font-size: 60px;
+        margin-bottom: 20px;
+      }
+
+      .hero p {
+        font-size: 24px;
+        margin-bottom: 35px;
+      }
+
+      .hero-text h1 {
+        font-size: 50px;
+        font-weight: bold;
+        color: white;
+        margin-bottom: 10px;
+      }
+
+      .vote-btn {
+        display: inline-block;
+        padding: 14px 35px;
+        font-size: 18px;
+        border: none;
+        border-radius: 30px;
+        background: #00c9a7;
+        color: white;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .vote-btn:hover {
+        background: #00a88a;
+        transform: scale(1.05);
+      } * { 
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial,sans-serif;
+      }
+
+      body {
+        height: 100vh;
+        background: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+        url("https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        color:azure;
+        text-align: center;
+      }
+
+      .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 40px;
+        background-color: rgba(0,0,0,0.2);
+      }
+    
+      .logo {
+        font-size: 30px;
+        font-weight: bold;
+      }
+      
+      .nav-links a {
+        color: white;
+        text-decoration: none;
+        margin-left: 25px;
+        font-size: 18px;
+      }
+      
+      .hero {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+      }
+
+      hero h1 {
+        font-size: 60px;
+        margin-bottom: 20px;
+      }
+
+      .hero p {
+        font-size: 24px;
+        margin-bottom: 35px;
+      }
+
+      .hero-text h1 {
+        font-size: 50px;
+        font-weight: bold;
+        color: white;
+        margin-bottom: 10px;
+      }
+
+      .start-btn {
+        display: inline-block;
+        padding: 14px 35px;
+        font-size: 18px;
+        border: none;
+        border-radius: 30px;
+        background: #00c9a7;
+        color: white;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .start-btn:hover {
+        background: #00a88a;
+        transform: scale(1.05);
+      }
+    
+      body {
+        margin: 0;
+        padding: 0;
+      }
+      form {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 150px auto 0 auto;
+        width: 300px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      select {
+        padding: 12px;
+        border: none;
+        border-radius: 8px;
+        font-size: 16px;
+        outline:none;
+        margin-top: 10px;
+      }
+
+      input {
+        padding: 12px;
+        border: none;
+        border-radius: 8px;
+        outline: none;
+        font-size: 16px;
+      }
+
+      .login-text {
+        margin-top: 15px;
+        font-size: 14px;
+      }
+
+      .login-text a {
+        color: #00c9a7;
+        text-decoration: none;
+      }
+
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 20px;
+        width: 300px;
+    }
+
+    input {
+        padding: 12px 15px;
+        border: none;
+        border-radius: 8px;
+        outline: none;
+        font-size: 16px;
+        background: rgba(255, 255, 255, 0.9);
+    }
+
+    input:focus {
+        border: 2px solid #00c9a7;
+        background: white;
+    }
+
+    .btn { 
+        display: inline-block;
+        padding: 14px;
+        border-radius: 30px;
+        background: linear-gradient(45deg, #00c9a7, #007cf0);
+        color: white;
+        font-size: 16px;
+        text-align: center;
+        border: none;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        transform: scale(1.05);
+        background: linear-gradient(45deg, #00a88a, #005bb5);
+    }
+
+    .login-text {
+        margin-top: 15px;
+        font-size: 14px;
+        color: #ddd;
+    }
+
+    .login-text a {
+        color: #00c9a7;
+        text-decoration: none;
+        font-weight: 500;
+    }
+
+    .vote-box {
+      width: 400px;
+      padding: 40px;
+      border-radius: 15px;
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(10px);
+      color: white;
+      text-align: center;
+      margin: 0 auto;
+      box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }
+
+    .candidate-optional {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(255,255,0.1);
+      padding: 12px;
+      border-radius: 10px;
+      margin-bottom: 15px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .candidate-optional.hover {
+      background: rgba(255,255,255,0.2);
+    }
+
+    .candidate-optional input {
+      transform: scale(1.2);
+    }
+
+    .container h1 { 
+      font-size: 45px;
+      margin-bottom: 15px;
+    }
+
+    .container p {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+
+    .container div {
+      animation: pop 0.5s ease;
+    }
+
+    @keyframes pop {
+      0% {
+        transform: scale(0.5);
+      }
+      100% {
+        transform: scale(1);
+      }
+    }
+
+    

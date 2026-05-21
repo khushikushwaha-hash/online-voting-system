@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static',
+    filename='style.css')}}">
+</head>
+<body>
+  <div class="container">
+    {% for msg in get_flashed_messages() %}
+        <p style="
+            background: red;
+            color: white;
+            padding: 12px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            font-weight: bold;
+            text-align: center;
+        ">
+             {{ msg }}
+        </p>
+    {% endfor %}
+    <h2>Register</h2>
+    <p>Create your account to vote</p>
+    <form method="POST">
+        <input type="number" name="voter_id" placeholder="Voter Id*" required>
+        <input type="text" name="username" placeholder="Username*" required>
+        <input type="password" name="password" placeholder="Password*" required>
+        <input type="text" name="age" placeholder="Age" required>
+        <select name="gender" required>
+            <option value="" selected>Select Gender</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+            <option value="other">Other</option>
+        </select>
+        <button type="submit" class="btn">Register</button>
+    </form>
+
+    <p class="login-text">
+        Already have an account? <a href="/login">Login</a>
+    </p>
+  </div>
+</body>
+</html>

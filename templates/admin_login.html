@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login</title>
+</head>
+<body style="
+margin: 0;
+padding: 0;
+height: 100vh;
+display: flex;
+flex-direction: column;
+align-items: center;
+background: #0f172a;
+font-family: Segoe UI,sans-serif;
+color:white;
+">
+<div style="
+margin-top: 60px;
+width: 350;
+background: rgba(255,255,255,0.1);
+padding:35px;
+border-radius: 20px;
+backdrop-filter:blur(10px);
+text-align: center;
+box-shadow: 0 0 20px rgba(0,0,0,0.5);
+">
+<h1 style="
+    margin-bottom: 25px;
+    font-size: 45px;
+    color: #00ffff;
+    ">
+        Admin Login
+</h1>
+{% with messages = get_flashed_messages() %}
+  {% if messages %}
+    {% for msg in messages %}
+      <p style="color: red;
+          background: white;
+          padding: 10px;
+          border-radius: 10px;
+          font-weight: bold;
+          margin-bottom: 15px;
+        ">
+            {{ msg }}
+      </p>
+    {% endfor %}
+  {% endif %}
+{% endwith %}
+
+<form method="POST">
+    <input type="text" name="username" placeholder="Admin Username" required
+    style="
+    width: 95%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border:none;
+    border-radius: 12px;
+    font-size: 18px;
+    ">          
+    
+    <input type="password" name="password" placeholder="Admin Password" required
+    style="
+    width: 95%;
+    padding: 15px;
+    margin-bottom: 25px;
+    border: none;
+    border-radius: 12px;
+    font-size: 18px;
+    ">
+    <br>
+
+    <button type="submit"
+    style="
+    width: 100px;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background:#00ffff;
+    color: black;
+    font-size: 18px;
+    font-weight: bold;
+    cursor:pointer;
+    ">
+    Login
+    </button>  
+</form>
+</div>
+</body>
+</html>

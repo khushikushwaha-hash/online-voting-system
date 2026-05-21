@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Voting System</title>
+</head>
+    <link rel="stylesheet"
+    href="{{ url_for('static',
+    filename='style.css')}}">
+<body>
+
+    <div class="navbar">
+       <div class="logo">
+        Welcome User!
+       </div>
+
+       <div class="nav-links">
+           <a href="/">Home</a>
+           <a href="/register">Register</a>
+           <a href="/login">Login</a>
+           <a href="/admin_login">Admin Login</a>
+       </div> 
+
+    </div>
+
+    <div class="hero-text">
+        <h1><span>Online Voting System</span></h1>
+        <p>
+            Building Trust Through Secure Digital Elections
+        <p><br><br><br>
+            
+        <a href="/register" class="vote-btn">Start Voting</a>
+        </div>
+    </div>
+
+</body>
+</html>

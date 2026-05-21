@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+</head>
+<body style="
+margin: 0;
+padding: 0;
+height: 100vh;
+font-family: Arial;
+background: #0f172a;
+min-height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+">
+<div style="
+width: 650px;
+background: rgba(255,255,255,0.08);
+padding: 40px;
+border-radius: 20px;
+backdrop-filter: blur(10px);
+box-shadow: 0 0 20px rgba(0,0,0,0.5);
+color: white;
+">
+    <h1 style="
+    text-align: center;
+    color: #00ffff;
+    margin-bottom: 30px;
+    font-size: 42px;
+    ">
+       Welcome, Admin!
+    </h1>
+    <h2 style="margin-bottom: 20px;">
+        Manage Candidates
+    </h2>
+
+    <form method="POST" action="/add_candidate">
+       <input type="text" name="name" placeholder="Enter Candidate Name" required
+       style="
+       width: 70%;
+       padding: 14px;
+       border: none;
+       border-radius: 10px;
+       font-size: 16px;
+       ">
+    <button type="submit"
+    style="
+    padding: 14px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #00ffff;
+    color: black;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    ">
+    Add Candidate
+    </button>
+
+    </form>
+    <h2 style="
+    margin-top: 35px;
+    margin-bottom: 20px;
+    ">
+    Existing Candidates
+    </h2>
+    
+    <ul style="
+    list-style: none;
+    padding: 0;
+    ">  
+        {% for c in candidates %}
+
+        <li style="
+        background: rgba(255,255,255,0.1);
+        padding: 15px;
+        border-radius: 10px;
+        margin-bottom: 15px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        ">
+            {{ c[1] }}
+
+            <a href="/delete_candidate/{{ c[0] }}"
+            style="
+            text-decoration: none;
+            background: #ff4d4d;
+            color: white;
+            padding: 8px 14px;
+            border-radius: 8px;
+            font-weight: bold;
+            ">
+              Remove
+            </a>
+
+        </li>
+        {% endfor %}
+    </ul>
+
+    <div style="
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    ">
+        <a href="/result"
+        style="
+        text-decoration: none;
+        background: #22c55e;
+        color: white;
+        padding: 12px 20px;
+        border-radius: 10px;
+        font-weight: bold;
+        ">
+          View Result
+        </a>
+
+        <a href="/admin_logout"
+        style="
+        text-decoration: none;
+        background: #facc15;
+        color: black;
+        padding: 12px 20px;
+        border-radius:10px ;
+        font-weight: bold;
+        ">
+        Logout
+        </a>
+
+    </div>
+</div>
+
+</body>
+</html>
